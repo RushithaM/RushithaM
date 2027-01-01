@@ -1,14 +1,4 @@
-<!-- Pictures follow each visitor's GitHub theme. The button opens the whole page in the other mode. -->
-<details>
-<summary><a name="mode"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-mode-dark.svg"><img src="./assets/btn-mode-light.svg" alt="Switch between dark and light mode"></picture></a></summary>
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/page-light.svg"><img src="./assets/page-dark.svg" width="100%" alt="The whole page in the other mode"></picture>
-
-</details>
-
-<br>
-
+<!-- Pictures follow each visitor's GitHub theme. -->
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="100%" alt="Rushitha Mettukuru. Behind the scenes of building platforms. Software engineer at VComply in Bengaluru. Infrastructure and security by day, small apps after hours."></picture>
 
 <br>
