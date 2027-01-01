@@ -11,18 +11,19 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/day-dark.svg"><img src="./assets/day-light.svg" width="100%" alt="A day with my apps. 8:00 Aajlist, a to-do app that understands plain words. 11:00 OTP Desk, login codes on any device. 13:00 BiteBuddy, the week of meals, with R K Jyothish. 16:00 Sparkie, a desktop pet, with R K Jyothish. 19:00 Tripmate, trips with friends and shared costs. 22:00 Devle, one tech riddle before bed."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/day-title-dark.svg"><img src="./assets/day-title-light.svg" width="100%" alt="A day with my apps"></picture>
 
 <p>
-<a href="https://aajlist.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/app-aajlist-dark.svg"><img src="./assets/app-aajlist-light.svg" alt="Open Aajlist"></picture></a>
-<a href="https://tripmate-five-rosy.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/app-tripmate-dark.svg"><img src="./assets/app-tripmate-light.svg" alt="Open Tripmate"></picture></a>
-<a href="https://github.com/RushithaM/Devle"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/app-devle-dark.svg"><img src="./assets/app-devle-light.svg" alt="Open Devle"></picture></a>
-<a href="https://bite-buddy-rho.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/app-bitebuddy-dark.svg"><img src="./assets/app-bitebuddy-light.svg" alt="Open BiteBuddy"></picture></a>
-<a href="https://github.com/RushithaM/Sparkie"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/app-sparkie-dark.svg"><img src="./assets/app-sparkie-light.svg" alt="Open Sparkie"></picture></a>
-<a href="https://otp-desk.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/app-otp-desk-dark.svg"><img src="./assets/app-otp-desk-light.svg" alt="Open OTP Desk"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/day-phone-dark.svg"><img src="./assets/day-phone-light.svg" width="28.5%" align="left" alt="A phone going through the day with six apps"></picture>
+<a href="https://aajlist.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/day-aajlist-dark.svg"><img src="./assets/day-aajlist-light.svg" width="64%" align="top" alt="8:00 Aajlist, a to-do app that understands plain words"></picture></a>
+<a href="https://otp-desk.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/day-otp-desk-dark.svg"><img src="./assets/day-otp-desk-light.svg" width="64%" align="top" alt="11:00 OTP Desk, login codes on any device"></picture></a>
+<a href="https://bite-buddy-rho.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/day-bitebuddy-dark.svg"><img src="./assets/day-bitebuddy-light.svg" width="64%" align="top" alt="13:00 BiteBuddy, the week of meals, with R K Jyothish"></picture></a>
+<a href="https://github.com/RushithaM/Sparkie"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/day-sparkie-dark.svg"><img src="./assets/day-sparkie-light.svg" width="64%" align="top" alt="16:00 Sparkie, a desktop pet, with R K Jyothish"></picture></a>
+<a href="https://tripmate-five-rosy.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/day-tripmate-dark.svg"><img src="./assets/day-tripmate-light.svg" width="64%" align="top" alt="19:00 Tripmate, trips with friends and shared costs"></picture></a>
+<a href="https://github.com/RushithaM/Devle"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/day-devle-dark.svg"><img src="./assets/day-devle-light.svg" width="64%" align="top" alt="22:00 Devle, one tech riddle before bed"></picture></a>
 </p>
 
-<br>
+<br clear="all">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-dark.svg"><img src="./assets/connect-light.svg" width="100%" alt="Let's connect. Open to discussing cloud infrastructure, platform engineering, AI in compliance and impactful engineering opportunities."></picture>
 
