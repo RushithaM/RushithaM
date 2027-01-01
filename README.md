@@ -12,7 +12,7 @@
 <a href="https://bite-buddy-rho.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/day-bitebuddy-dark.svg"><img src="./assets/day-bitebuddy-light.svg" width="64%" align="top" alt="13:00 BiteBuddy, the week of meals, with R K Jyothish"></picture></a>
 <a href="https://github.com/RushithaM/Sparkie"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/day-sparkie-dark.svg"><img src="./assets/day-sparkie-light.svg" width="64%" align="top" alt="16:00 Sparkie, a desktop pet, with R K Jyothish"></picture></a>
 <a href="https://tripmate-five-rosy.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/day-tripmate-dark.svg"><img src="./assets/day-tripmate-light.svg" width="64%" align="top" alt="19:00 Tripmate, trips with friends and shared costs"></picture></a>
-<a href="https://github.com/RushithaM/Devle"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/day-devle-dark.svg"><img src="./assets/day-devle-light.svg" width="64%" align="top" alt="22:00 Devle, one tech riddle before bed"></picture></a>
+<a href="https://devle-gamma.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/day-devle-dark.svg"><img src="./assets/day-devle-light.svg" width="64%" align="top" alt="22:00 Devle, one tech riddle before bed"></picture></a>
 <br clear="all">
 </p>
 
