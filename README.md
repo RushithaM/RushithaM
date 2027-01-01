@@ -1,15 +1,7 @@
 <!-- Pictures follow each visitor's GitHub theme. -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="100%" alt="Rushitha Mettukuru. Behind the scenes of building platforms. Software engineer at VComply in Bengaluru. Infrastructure and security by day, small apps after hours."></picture>
-
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/belt-dark.svg"><img src="./assets/belt-light.svg" width="100%" alt="Code moves along a conveyor belt through build, security scan and package, then ships to AWS and GCP as a live app."></picture>
-
-<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="100%" alt="Rushitha Mettukuru. Behind the scenes of building platforms. Software engineer at VComply in Bengaluru. Infrastructure and security by day, small apps after hours. Code moves along a conveyor belt through build, security scan and package, then ships to AWS and GCP as a live app."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/layers-dark.svg"><img src="./assets/layers-light.svg" width="100%" alt="What I do, in four layers of one app. Cloud: AWS, GCP and Docker. Security: security standards at VComply. AI: chatbots and document analysis. Full stack: TypeScript, React, Node.js and PostgreSQL."></picture>
-
-<br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/day-title-dark.svg"><img src="./assets/day-title-light.svg" width="100%" alt="A day with my apps"></picture>
 
@@ -21,9 +13,8 @@
 <a href="https://github.com/RushithaM/Sparkie"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/day-sparkie-dark.svg"><img src="./assets/day-sparkie-light.svg" width="64%" align="top" alt="16:00 Sparkie, a desktop pet, with R K Jyothish"></picture></a>
 <a href="https://tripmate-five-rosy.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/day-tripmate-dark.svg"><img src="./assets/day-tripmate-light.svg" width="64%" align="top" alt="19:00 Tripmate, trips with friends and shared costs"></picture></a>
 <a href="https://github.com/RushithaM/Devle"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/day-devle-dark.svg"><img src="./assets/day-devle-light.svg" width="64%" align="top" alt="22:00 Devle, one tech riddle before bed"></picture></a>
-</p>
-
 <br clear="all">
+</p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-dark.svg"><img src="./assets/connect-light.svg" width="100%" alt="Let's connect. Open to discussing cloud infrastructure, platform engineering, AI in compliance and impactful engineering opportunities."></picture>
 
